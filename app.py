@@ -23,7 +23,7 @@ MAX_QUESTIONS = 20         # najviše pitanja po razgovoru (kontrola troškova)
 
 # ---------------------------------------------------------------- stranica
 st.set_page_config(page_title="Studentski asistent", page_icon="🎓")
-st.title("🎓 Studentski asistent")
+st.title("🎓 Studentska asistentica")
 
 with st.sidebar:
     st.header("O asistentu")
